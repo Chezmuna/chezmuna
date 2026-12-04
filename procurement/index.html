@@ -76,10 +76,16 @@ select.fld option{background:#030712}
     <ol class="mt-8 divide-y divide-white/10 border-t border-white/10">
       <li class="py-5 grid md:grid-cols-[3rem_16rem_1fr] gap-x-4 gap-y-1"><span class="text-2xl font-extrabold text-gold-400">1</span><h3 class="font-bold text-white">You send a request</h3><p class="text-slate-400">Product, specification, quantity, delivery location and the date you need it.</p></li>
       <li class="py-5 grid md:grid-cols-[3rem_16rem_1fr] gap-x-4 gap-y-1"><span class="text-2xl font-extrabold text-gold-400">2</span><h3 class="font-bold text-white">We confirm the details</h3><p class="text-slate-400">We contact you on WhatsApp or by phone to fill gaps and agree what a good quote looks like.</p></li>
-      <li class="py-5 grid md:grid-cols-[3rem_16rem_1fr] gap-x-4 gap-y-1"><span class="text-2xl font-extrabold text-gold-400">3</span><h3 class="font-bold text-white">We find and check suppliers</h3><p class="text-slate-400">We shortlist suppliers and check company registration, references and the documents you require.</p></li>
+      <li class="py-5 grid md:grid-cols-[3rem_16rem_1fr] gap-x-4 gap-y-1"><span class="text-2xl font-extrabold text-gold-400">3</span><h3 class="font-bold text-white">We find and check suppliers</h3><p class="text-slate-400">We shortlist suppliers and check company registration, business address, product certificates, supply capacity and references. We call a supplier verified only after these checks are complete.</p></li>
       <li class="py-5 grid md:grid-cols-[3rem_16rem_1fr] gap-x-4 gap-y-1"><span class="text-2xl font-extrabold text-gold-400">4</span><h3 class="font-bold text-white">You receive compared quotations</h3><p class="text-slate-400">Price, payment terms, lead time and documents, laid out so the options are easy to compare.</p></li>
       <li class="py-5 grid md:grid-cols-[3rem_16rem_1fr] gap-x-4 gap-y-1"><span class="text-2xl font-extrabold text-gold-400">5</span><h3 class="font-bold text-white">We follow the order</h3><p class="text-slate-400">Inspection where needed, delivery milestones and a record of the completed transaction.</p></li>
     </ol>
+    <h2 class="text-2xl font-extrabold text-white mt-14">What we source</h2>
+    <ul class="mt-4 grid sm:grid-cols-2 gap-x-8 gap-y-2 text-slate-400 text-sm">
+      <li>Industrial and non-ferrous metals</li><li>Industrial chemicals</li>
+      <li>Machinery, equipment and spare parts</li><li>Electrical and engineering materials</li>
+      <li>Manufacturing and processing inputs</li><li>Construction and infrastructure materials</li>
+    </ul>
     <div class="mt-10 grid md:grid-cols-2 gap-6">
       <div class="glass-panel rounded-2xl p-6"><h3 class="font-bold text-white mb-2">For buyers</h3><p class="text-sm text-slate-400">Manufacturers needing raw materials and industrial inputs, engineering and construction firms working from a bill of quantities, and procurement teams that want more than one reliable quote.</p></div>
       <div class="glass-panel rounded-2xl p-6"><h3 class="font-bold text-white mb-2">For suppliers</h3><p class="text-sm text-slate-400">Distributors and specialist industrial suppliers who want specific, genuine requests that match what they stock. No listing fee. Any fee is agreed with you in advance and tied to a completed transaction.</p></div>
@@ -90,7 +96,7 @@ select.fld option{background:#030712}
 <section id="request" class="py-16">
   <div class="max-w-3xl mx-auto px-6">
     <h2 class="text-3xl font-extrabold text-white">Send a request</h2>
-    <p class="mt-3 text-sm text-slate-400">We are starting with a small number of assignments in Lagos. A person at Chezmuna reads every request and replies within two working days. Prefer to write? Email <a class="text-gold-400 underline" href="mailto:info@chezmuna.com">info@chezmuna.com</a> or message us on WhatsApp: <a class="text-gold-400 underline" href="https://wa.me/2348060045544">+234 806 004 5544</a>.</p>
+    <p class="mt-3 text-sm text-slate-400">We are starting with a small number of assignments in Lagos. We acknowledge and review every request within two working days. That reply confirms whether your requirement is clear enough to source and agrees a realistic timeline for quotations. If we cannot identify a suitable supplier, we tell you. Prefer to write? Email <a class="text-gold-400 underline" href="mailto:info@chezmuna.com">info@chezmuna.com</a> or message us on WhatsApp: <a class="text-gold-400 underline" href="https://wa.me/2348060045544">+234 806 004 5544</a>.</p>
 
     <div class="mt-8 flex border-b border-white/10" role="tablist" aria-label="Request type">
       <button class="tab px-5 py-3 text-sm font-semibold text-slate-400 border-b-2 border-transparent -mb-px" role="tab" id="t-buyer" aria-controls="p-buyer" aria-selected="true">I need to buy</button>
@@ -138,6 +144,8 @@ select.fld option{background:#030712}
               <div><label class="lbl">Company email</label><input class="fld" name="email" type="email" required autocomplete="email"></div>
               <div><label class="lbl">WhatsApp / phone</label><input class="fld" name="phone" type="tel" required autocomplete="tel" placeholder="+234 ..."></div>
               <div><label class="lbl">Best way to reach you</label><select class="fld" name="contact_pref"><option>WhatsApp</option><option>Phone call</option><option>Email</option></select></div>
+              <div><label class="lbl">You are</label><select class="fld" name="buyer_type" required><option value="">Select</option><option>End user buying for own company</option><option>Purchasing agent for a company</option><option>Contractor buying for a project</option><option>Trader or reseller</option><option>Other</option></select></div>
+              <div><label class="lbl">Can you approve this purchase?</label><select class="fld" name="authority" required><option value="">Select</option><option>Yes</option><option>No, I need approval</option><option>Not sure yet</option></select></div>
             </div>
           </fieldset>
           <div>
@@ -199,7 +207,7 @@ select.fld option{background:#030712}
   <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
     <div>
       <p>&copy; 2026 Chezmuna Enterprises (BN: OG 6817). All rights reserved.</p>
-      <p class="text-[10px] text-slate-600 mt-1">Industrial Procurement Desk | Lagos, Nigeria. A supplier is described as verified only after we have checked their documents ourselves.</p>
+      <p class="text-[10px] text-slate-600 mt-1">Industrial Procurement Desk | Lagos, Nigeria. A supplier is described as verified only after we have checked their documents ourselves. Quotations are supplier offers and remain subject to the supplier's confirmation. Our checks reduce risk but do not remove it.</p>
     </div>
     <div class="flex items-center space-x-6 text-slate-400">
       <a href="/" class="hover:text-gold-400 transition">Home</a>
